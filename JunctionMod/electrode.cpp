@@ -27,8 +27,8 @@ int Electrode::NearestH(Molecule& examMole, int ithAtom, char Decision)
 	double atom2x, atom2y, atom2z;
 	double NearestDist = 0.0;
 	double Dist;
-	int NearHnum; 
-	for (int i=0;i<examMole.GetAtomCount();i++)
+	int NearHnum, atomCount = examMole.GetAtomCount();
+	for (int i=0;i< atomCount ;i++)
 	{
 		if (examMole.GetAtomSym(i) == "H")
 		{
