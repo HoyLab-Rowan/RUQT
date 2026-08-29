@@ -13,8 +13,9 @@ void Electrode::JuncLocate(Molecule& examMole, int& atom1, int& atom2)
 	atom2 = 0;
 	for (int i=0;i<examMole.GetAtomCount();i++)
 	{
-		if (examMole.GetAtomSym(i) == "S" && ithJunc == 0){atom1 = i; ithJunc++;}
-		else if (examMole.GetAtomSym(i) == "S" && ithJunc == 1){atom2 = i;}
+		std::string atomSymb = examMole.GetAtomSym(i);
+		if (atomSymb == "S" && ithJunc == 0){atom1 = i; ithJunc++;}
+		else if (atomSymb == "S" && ithJunc == 1){atom2 = i;}
 	}
 	return;
 }
